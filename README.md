@@ -29,3 +29,11 @@ The first run downloads prices from Yahoo Finance and caches them in `data/`. Fi
 - **Survivorship bias:** the 30 stocks are large companies today, so firms that shrank or failed over the period are excluded.
 - **Daily features are noisy,** and rolling-window features overlap between consecutive days, so samples are not independent.
 - **Correlations are not stable over time,** so a network estimated over the full period averages over different regimes.
+
+## Acknowledgements
+
+The MIND method and the k-NN KL divergence code used here come from the original MIND repository by Isaac Sebenius: [github.com/isebenius/MIND](https://github.com/isebenius/MIND)
+This leverages the Perez-Cruz method for k-NN estimation of KL divergence: [https://doi.org/10.1109/ISIT.2008.4595271]
+
+ 1. Sebenius, I., Seidlitz, J., Warrier, V. et al. Robust estimation of cortical similarity networks from brain MRI. *Nature Neuroscience* 26, 1461–1471 (2023). https://doi.org/10.1038/s41593-023-01376-7
+2. Perez-Cruz, F. Kullback-Leibler divergence estimation of continuous distributions. *2008 IEEE International Symposium on Information Theory*, 1666–1670 (2008) https://doi.org/10.1109/isit.2008.4595271

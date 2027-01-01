@@ -30,7 +30,7 @@ The first run downloads prices from Yahoo Finance and caches them in `data/`. Fi
 - **Daily features are noisy,** and rolling-window features overlap between consecutive days, so samples are not independent.
 - **Correlations are not stable over time,** so a network estimated over the full period averages over different regimes.
 
-## Acknowledgements
+## Acknowledgements / References
 
 The MIND method and the k-NN KL divergence code used here come from the original MIND repository by Isaac Sebenius: [github.com/isebenius/MIND](https://github.com/isebenius/MIND)
 This leverages the Perez-Cruz method for k-NN estimation of KL divergence

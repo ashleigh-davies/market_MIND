@@ -1,21 +1,19 @@
 # market_MIND
 
-Applying methods from my PhD on brain similarity networks (MIND) to daily stock data.
+Applying MIND method designed for cortical similarity networks to daily stock data.
 
-MIND estimates the similarity between two brain regions from the KL divergence between their multivariate feature distributions, using a k-nearest-neighbour estimator. Here, each stock is treated as a "region" and each trading day as a "vertex" with three features: log return, log rolling volatility and log volume relative to its recent median.
+MIND estimates the similarity between two cortical surface regions based on inverse KL divergence between their multivariate feature distributions, using a k-nearest-neighbour estimation. Here, each stock is treated as a node of interest, and each trading day as a sample at which feature values are taken: log return, log rolling volatility and log volume relative to its recent median.
 
-## What the analysis does
+## Analysis Outline
 
-1. **Volatility and correlation:** rolling volatility by sector, the full correlation matrix, and the average pairwise correlation over time.
+1. **Volatility and correlation:** rolling volatility by sector, full correlation matrix, and average pairwise correlation between different stocks over time.
 2. **PCA:** how much variance the first component ("the market") explains, loadings, and how that share changes over time.
 3. **Correlation network:** a minimum spanning tree (Mantegna, 1999) and affinity propagation clustering, compared against sector labels.
-4. **Market MIND:** MIND networks between stocks under three preprocessing pipelines:
-   - z-scored features (standard MIND)
-   - PCA rotation only (should match z-scored, since k-NN distances are rotation-invariant)
-   - PCA whitening (removes covariance between features, which biases the k-NN KL estimator)
+4. **Market MIND:** MIND networks (Sebenius, 2023) between stocks
 5. **Longitudinal market MIND:** one network per calendar year, tracking within- and between-sector similarity.
+6. **Catch22 feature PCA** extraction of catch22 time series features for each stock, and PCA to identify key dimensions of variation between stock trajectories.
 
-## Running it
+## Requirements
 
 Requires `numpy`, `pandas`, `scipy`, `scikit-learn`, `matplotlib`, `seaborn` and `yfinance` (`pip install yfinance`).
 The MIND functions are imported from `MIND_proj/neonatal_MIND/MIND_helpers.py`.

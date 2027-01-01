@@ -26,9 +26,8 @@ The first run downloads prices from Yahoo Finance and caches them in `data/`. Fi
 
 ## Caveats
 
-- **Survivorship bias:** the 30 stocks are large companies today, so firms that shrank or failed over the period are excluded.
-- **Daily features are noisy,** and rolling-window features overlap between consecutive days, so samples are not independent.
-- **Correlations are not stable over time,** so a network estimated over the full period averages over different regimes.
+- **Survivorship bias:** applies MIND to 30 stocks of large companies -> firms that shrank or failed over the period are excluded.
+- **Autocorrelation across daily features:** rolling-window features overlap between consecutive days -> challenges sample independence.
 
 ## Acknowledgements / References
 

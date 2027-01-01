@@ -1,6 +1,6 @@
 # market_MIND
 
-Applying MIND method designed for cortical similarity networks to daily stock data.
+Applying time series analysis techniques and the MIND method designed for cortical similarity networks to daily stock data.
 
 MIND estimates the similarity between two cortical surface regions based on inverse KL divergence between their multivariate feature distributions, using a k-nearest-neighbour estimation. Here, each stock is treated as a node of interest, and each trading day as a sample at which feature values are taken: log return, log rolling volatility and log volume relative to its recent median.
 

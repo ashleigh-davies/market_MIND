@@ -33,7 +33,7 @@ The first run downloads prices from Yahoo Finance and caches them in `data/`. Fi
 ## Acknowledgements
 
 The MIND method and the k-NN KL divergence code used here come from the original MIND repository by Isaac Sebenius: [github.com/isebenius/MIND](https://github.com/isebenius/MIND)
-This leverages the Perez-Cruz method for k-NN estimation of KL divergence: [https://doi.org/10.1109/ISIT.2008.4595271]
+This leverages the Perez-Cruz method for k-NN estimation of KL divergence
 
  1. Sebenius, I., Seidlitz, J., Warrier, V. et al. Robust estimation of cortical similarity networks from brain MRI. *Nature Neuroscience* 26, 1461–1471 (2023). https://doi.org/10.1038/s41593-023-01376-7
 2. Perez-Cruz, F. Kullback-Leibler divergence estimation of continuous distributions. *2008 IEEE International Symposium on Information Theory*, 1666–1670 (2008) https://doi.org/10.1109/isit.2008.4595271

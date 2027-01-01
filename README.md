@@ -11,7 +11,7 @@ MIND estimates the similarity between two cortical surface regions based on inve
 3. **Correlation network:** a minimum spanning tree (Mantegna, 1999) and affinity propagation clustering, compared against sector labels.
 4. **Market MIND:** MIND networks (Sebenius, 2023) between stocks
 5. **Longitudinal market MIND:** one network per calendar year, tracking within- and between-sector similarity.
-6. **Catch22 feature PCA** extraction of catch22 time series features for each stock, and PCA to identify key dimensions of variation between stock trajectories.
+6. **Catch22 feature PCA:** extraction of catch22 time series features for each stock, and PCA to identify key dimensions of variation between stock trajectories.
 
 ## Requirements
 
